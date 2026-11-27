@@ -1,0 +1,4 @@
+*.part
+__pycache__/
+.env*
+tools/reading-clips/
